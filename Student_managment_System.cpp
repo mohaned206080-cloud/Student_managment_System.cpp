@@ -145,10 +145,9 @@ class Studentmanager {
                 students[i].removecourse(course);
                 return;
             }else {
-                cout<<"student is not exist"<<endl;
-                return;
             }
         }
+        cout<<"student is not exist"<<endl;
     }
     void display() {
         Student::resetcount();
